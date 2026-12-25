@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "references": [
+    "style.md"
+  ],
+  "required_ids": [
+    "hero",
+    "panel"
+  ],
+  "assets": [
+    {
+      "id": "hero",
+      "kind": "sprite",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        228
+      ],
+      "scale": 1,
+      "filter": "linear",
+      "require_transparency": true,
+      "frames": [
+        {
+          "source": "source/hero.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "pivot": [
+            128,
+            228
+          ],
+          "duration_ms": 120
+        }
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0
+          ],
+          "loop": true
+        }
+      },
+      "status": "draft",
+      "prompt_file": "prompts/hero.md",
+      "generation": {
+        "tool": "built-in image_gen",
+        "model": "unknown: tool did not report model version",
+        "transparent_background_requested": true
+      },
+      "consumers": [
+        "player.tscn:Visual"
+      ],
+      "references": [
+        "source/hero.png"
+      ]
+    },
+    {
+      "id": "panel",
+      "kind": "nine_patch",
+      "size": [
+        320,
+        130
+      ],
+      "frames": [
+        {
+          "source": "source/panel.png",
+          "rect": [
+            0,
+            0,
+            320,
+            130
+          ]
+        }
+      ],
+      "margins": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "content_margins": [
+        18,
+        14,
+        18,
+        14
+      ],
+      "axis_mode": "stretch",
+      "filter": "linear",
+      "status": "draft",
+      "prompt_file": "prompts/panel.md",
+      "generation": {
+        "tool": "built-in image_gen",
+        "model": "unknown: tool did not report model version",
+        "transparent_background_requested": true
+      },
+      "theme_bindings": [
+        {
+          "type": "PanelContainer",
+          "item": "panel"
+        },
+        {
+          "type": "Button",
+          "item": "normal"
+        },
+        {
+          "type": "Button",
+          "item": "hover",
+          "modulate": [
+            1,
+            1,
+            0.85,
+            1
+          ]
+        },
+        {
+          "type": "Button",
+          "item": "pressed",
+          "modulate": [
+            0.65,
+            0.8,
+            0.8,
+            1
+          ]
+        },
+        {
+          "type": "Button",
+          "item": "disabled",
+          "modulate": [
+            0.5,
+            0.5,
+            0.5,
+            1
+          ]
+        }
+      ],
+      "consumers": [
+        "hud.tscn:Panel"
+      ]
+    }
+  ]
+}

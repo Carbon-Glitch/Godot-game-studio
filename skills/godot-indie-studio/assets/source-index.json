@@ -1,0 +1,1190 @@
+[
+  {
+    "repo": "saschb2b/skills",
+    "tier": "core",
+    "commit": "31a6a1364b73ff24f388f9e35c6e3ccd9baa7d89",
+    "roles": [
+      "主策划",
+      "系统策划",
+      "文字编辑"
+    ],
+    "decision": "持续概念记录、核心取舍和直说判断；不继承固定英文语体或机械确认。",
+    "files": [
+      {
+        "path": "skills/productivity/game-design/SKILL.md",
+        "sha256": "8d41c66b3503461b8b5fd9fb81b7361bd64720a8918cb831ddaa59aa0f95ee51",
+        "url": "https://github.com/saschb2b/skills/blob/31a6a1364b73ff24f388f9e35c6e3ccd9baa7d89/skills/productivity/game-design/SKILL.md"
+      },
+      {
+        "path": "skills/productivity/no-slop/SKILL.md",
+        "sha256": "58e41ba30578dc7a2053842f276475f000b2348ae276bd2025cd1736eb064553",
+        "url": "https://github.com/saschb2b/skills/blob/31a6a1364b73ff24f388f9e35c6e3ccd9baa7d89/skills/productivity/no-slop/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "baxatron-git/claude-game-design-suite",
+    "tier": "core",
+    "commit": "5dd265ac2b143d13683766cdaae9695d3d871909",
+    "roles": [
+      "主策划",
+      "系统策划"
+    ],
+    "decision": "系统关系、状态规则与变更影响；按任务裁剪，不另建总控。",
+    "files": [
+      {
+        "path": "design-coherence-engine/SKILL.md",
+        "sha256": "737e3024be1110c00c15bfacb534eedee5da466585bd33b013f92b6a36c3a92b",
+        "url": "https://github.com/baxatron-git/claude-game-design-suite/blob/5dd265ac2b143d13683766cdaae9695d3d871909/design-coherence-engine/SKILL.md"
+      },
+      {
+        "path": "systems-interaction-mapper/SKILL.md",
+        "sha256": "8a5a077a06f651963034c36690d7ac6f130eec6bb970e8653404881c42ac76f9",
+        "url": "https://github.com/baxatron-git/claude-game-design-suite/blob/5dd265ac2b143d13683766cdaae9695d3d871909/systems-interaction-mapper/SKILL.md"
+      },
+      {
+        "path": "rules-formalizer/SKILL.md",
+        "sha256": "8e9cd3138d336158c2fd1556a0fe2cbb93544a16aafbb21e52e36574ff129c9e",
+        "url": "https://github.com/baxatron-git/claude-game-design-suite/blob/5dd265ac2b143d13683766cdaae9695d3d871909/rules-formalizer/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "koisama0411/act-combat-design",
+    "tier": "core",
+    "commit": "167f80465fb5feef9731a50f803e97dba1d6669d",
+    "roles": [
+      "战斗策划"
+    ],
+    "decision": "项目战斗约定到招式/资源需求；移除通用评分门槛与不适用的二游养成预设。",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "78e11a9472c9c4b25136af18d22240a9f80b963a6688308c5795a7ead0c7c4f1",
+        "url": "https://github.com/koisama0411/act-combat-design/blob/167f80465fb5feef9731a50f803e97dba1d6669d/SKILL.md"
+      },
+      {
+        "path": "references/moveset-design.md",
+        "sha256": "ca9eb2d129259db634c3ca047ce4c1776dbe5f2f2a427d01ccaa92fcb8b76a37",
+        "url": "https://github.com/koisama0411/act-combat-design/blob/167f80465fb5feef9731a50f803e97dba1d6669d/references/moveset-design.md"
+      },
+      {
+        "path": "references/boss-ai-and-arena.md",
+        "sha256": "650717562db6eea9504c2d7a84485cab45e1629cf6d09d1a9959e102ea41e99a",
+        "url": "https://github.com/koisama0411/act-combat-design/blob/167f80465fb5feef9731a50f803e97dba1d6669d/references/boss-ai-and-arena.md"
+      },
+      {
+        "path": "references/hit-feel-tech.md",
+        "sha256": "9455ec4e45788160e53062adaa336c8bc24493bc5b421f5137652d162f113c60",
+        "url": "https://github.com/koisama0411/act-combat-design/blob/167f80465fb5feef9731a50f803e97dba1d6669d/references/hit-feel-tech.md"
+      },
+      {
+        "path": "conventions/TEMPLATE.md",
+        "sha256": "8e5b5a84356631af5886a8c701567018927be8a282c1dcefa21b7f66965c1906",
+        "url": "https://github.com/koisama0411/act-combat-design/blob/167f80465fb5feef9731a50f803e97dba1d6669d/conventions/TEMPLATE.md"
+      }
+    ]
+  },
+  {
+    "repo": "Wilson520403/game-design-skills",
+    "tier": "core",
+    "commit": "f7dfc00131c0a228538595d7006de4621449ec2c",
+    "roles": [
+      "关卡策划",
+      "数值策划"
+    ],
+    "decision": "机制教学、空间尺度与计算方法；模板输出和默认分数不当实测。",
+    "files": [
+      {
+        "path": "game-design-workshop/SKILL.md",
+        "sha256": "417cae7a14408e0fe277f1d6b79bff3edead95afd2ebcb2203b0606808ff138c",
+        "url": "https://github.com/Wilson520403/game-design-skills/blob/f7dfc00131c0a228538595d7006de4621449ec2c/game-design-workshop/SKILL.md"
+      },
+      {
+        "path": "nintendo-game-design/SKILL.md",
+        "sha256": "8c3767f12fd552e379000fb46628d3649144a5d06962ac8a448d67bf5189ed8e",
+        "url": "https://github.com/Wilson520403/game-design-skills/blob/f7dfc00131c0a228538595d7006de4621449ec2c/nintendo-game-design/SKILL.md"
+      },
+      {
+        "path": "level-design-craft/SKILL.md",
+        "sha256": "2ff94d6ca8443640719af04aadc110c5b693ae9786bea9659f0c835cd9e36496",
+        "url": "https://github.com/Wilson520403/game-design-skills/blob/f7dfc00131c0a228538595d7006de4621449ec2c/level-design-craft/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "Whaocaii/ai-game-skills",
+    "tier": "core",
+    "commit": "c3d7a12947c0f97fe6654573ad7bf7ce48a09817",
+    "roles": [
+      "数值策划"
+    ],
+    "decision": "单位/参数实验/局内压力；品类模块按实际玩法启用。",
+    "files": [
+      {
+        "path": "skills/number-orchestrator/SKILL.md",
+        "sha256": "f00c81c29470086c1a3054eaa6ab796de2b74322189fdf5ad88e9ae2ad4d722d",
+        "url": "https://github.com/Whaocaii/ai-game-skills/blob/c3d7a12947c0f97fe6654573ad7bf7ce48a09817/skills/number-orchestrator/SKILL.md"
+      },
+      {
+        "path": "skills/number-shared/SKILL.md",
+        "sha256": "6e32d55bffd7a37108145b8b4c9550174dfe7ddd6bb904147c6640aa0d517549",
+        "url": "https://github.com/Whaocaii/ai-game-skills/blob/c3d7a12947c0f97fe6654573ad7bf7ce48a09817/skills/number-shared/SKILL.md"
+      },
+      {
+        "path": "skills/number-survivor-like/SKILL.md",
+        "sha256": "deba04555e46459de017d9e11685a808f0d8c81d5fcfa9f9873006eea67e7fc3",
+        "url": "https://github.com/Whaocaii/ai-game-skills/blob/c3d7a12947c0f97fe6654573ad7bf7ce48a09817/skills/number-survivor-like/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "mattstruble/skills",
+    "tier": "core",
+    "commit": "6f5f38bfdb1591b4e771cff60cc32c744d56f634",
+    "roles": [
+      "剧情文案",
+      "关卡策划",
+      "主美术",
+      "主程序"
+    ],
+    "decision": "人物能动性、空间选择、视觉诊断、接口设计；修正运行时内存分类等技术断言，剔除强制个人美学。",
+    "files": [
+      {
+        "path": "game-narrative/SKILL.md",
+        "sha256": "ca0e30350d64950db73652a9c6c3e495aaba362c95c779c60879333f6c64dc95",
+        "url": "https://github.com/mattstruble/skills/blob/6f5f38bfdb1591b4e771cff60cc32c744d56f634/game-narrative/SKILL.md"
+      },
+      {
+        "path": "level-design/SKILL.md",
+        "sha256": "092001109ebf6e393722239fc49dc2be56b0ee5f720fb884974cd791b7e2f8e6",
+        "url": "https://github.com/mattstruble/skills/blob/6f5f38bfdb1591b4e771cff60cc32c744d56f634/level-design/SKILL.md"
+      },
+      {
+        "path": "game-visuals/SKILL.md",
+        "sha256": "640f63e386e0e0d1c7c369a0c8363a7802e08dd485c81d4b355909b9d11eb2d6",
+        "url": "https://github.com/mattstruble/skills/blob/6f5f38bfdb1591b4e771cff60cc32c744d56f634/game-visuals/SKILL.md"
+      },
+      {
+        "path": "game-visuals/references/art-direction.md",
+        "sha256": "4925f2f6be0646ae2ae8c8de69941f64ce62cadfb3c73f97a8cff05c104b099d",
+        "url": "https://github.com/mattstruble/skills/blob/6f5f38bfdb1591b4e771cff60cc32c744d56f634/game-visuals/references/art-direction.md"
+      },
+      {
+        "path": "godot/SKILL.md",
+        "sha256": "219bdb404e6ea673ca9bbfb769a0c2466bfb3ea9001b6b1bf62a437ee3cf8a5c",
+        "url": "https://github.com/mattstruble/skills/blob/6f5f38bfdb1591b4e771cff60cc32c744d56f634/godot/SKILL.md"
+      },
+      {
+        "path": "software-design/SKILL.md",
+        "sha256": "423d78542a93b9d15ed2b167655cba6167705724c84e5193c70ec15b74223f68",
+        "url": "https://github.com/mattstruble/skills/blob/6f5f38bfdb1591b4e771cff60cc32c744d56f634/software-design/SKILL.md"
+      },
+      {
+        "path": "game-performance/SKILL.md",
+        "sha256": "033c5cde4e9a4166b46401426e490bbe08dc34485d5e82ba1c73e168ab072ab0",
+        "url": "https://github.com/mattstruble/skills/blob/6f5f38bfdb1591b4e771cff60cc32c744d56f634/game-performance/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "bindaksu/gamedev-skills",
+    "tier": "core",
+    "commit": "1fc844644ce26a40f0269a8bd3efe326e554bb7c",
+    "roles": [
+      "剧情文案",
+      "战斗策划",
+      "数值策划"
+    ],
+    "decision": "真实文本生产、时序/伤害模型和交接字段；不直接采用手游默认参数。",
+    "files": [
+      {
+        "path": "skills/gamedev-script-writer/SKILL.md",
+        "sha256": "95df9bbb6e59ed2ac5e27a3ab8a16f1eadd52786d292f9059eb5af371f1831d7",
+        "url": "https://github.com/bindaksu/gamedev-skills/blob/1fc844644ce26a40f0269a8bd3efe326e554bb7c/skills/gamedev-script-writer/SKILL.md"
+      },
+      {
+        "path": "skills/gamedev-combat-designer/SKILL.md",
+        "sha256": "bb9fac79d4d14f66c368f8562a451832f44d46e6f16a31635828a146efdfd2fa",
+        "url": "https://github.com/bindaksu/gamedev-skills/blob/1fc844644ce26a40f0269a8bd3efe326e554bb7c/skills/gamedev-combat-designer/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "bmad-code-org/bmad-module-game-dev-studio",
+    "tier": "core",
+    "commit": "ff8870955203e1665f4bf75a64049078e6d4080c",
+    "roles": [
+      "制作总控",
+      "主策划",
+      "主程序"
+    ],
+    "decision": "设计到任务/证据的追踪、轻量生产纪律；只维护一套记录，取消例行复审和菜单。",
+    "files": [
+      {
+        "path": "src/workflows/2-design/gds-gdd/SKILL.md",
+        "sha256": "836a742117ff0ff429c2bf2482792928342eb20a52ba5e43824a7bd4c20a20c2",
+        "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/ff8870955203e1665f4bf75a64049078e6d4080c/src/workflows/2-design/gds-gdd/SKILL.md"
+      },
+      {
+        "path": "src/workflows/gds-quick-flow/gds-quick-dev/SKILL.md",
+        "sha256": "23549e6cae7d2af8a0fc6a1a64fecc69a2874e39955234a139610055aad9c695",
+        "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/ff8870955203e1665f4bf75a64049078e6d4080c/src/workflows/gds-quick-flow/gds-quick-dev/SKILL.md"
+      },
+      {
+        "path": "src/workflows/gametest/gds-playtest-plan/SKILL.md",
+        "sha256": "829c3df8c5dc957e8efc8377b5b2793560e07febb692dd284bebdf5cee7b7052",
+        "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/ff8870955203e1665f4bf75a64049078e6d4080c/src/workflows/gametest/gds-playtest-plan/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "AlterLab-IEU/AlterLab_GameForge",
+    "tier": "core",
+    "commit": "5f5148d61986b32299070e87fcd4a1ab3718eacf",
+    "roles": [
+      "主美术",
+      "主程序",
+      "剧情文案"
+    ],
+    "decision": "美术与技术职责、人物声音和交接；去除虚构履历、固定模型、任意KPI与绝对主题统一。",
+    "files": [
+      {
+        "path": "skills/agents/game-art-director/SKILL.md",
+        "sha256": "dae3a6cd4ba5e9c5d5c46a912f58691c61b3bcae60aca0252b315a9715bb3473",
+        "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/5f5148d61986b32299070e87fcd4a1ab3718eacf/skills/agents/game-art-director/SKILL.md"
+      },
+      {
+        "path": "skills/agents/game-technical-director/SKILL.md",
+        "sha256": "b2a0d92ace7cfe9251122cd9ad7135a990bee4c4e1a49fca5ba5ab53e0b8faa5",
+        "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/5f5148d61986b32299070e87fcd4a1ab3718eacf/skills/agents/game-technical-director/SKILL.md"
+      },
+      {
+        "path": "skills/agents/game-narrative-director/SKILL.md",
+        "sha256": "e359da23e281745b04af4e4760175cf78d0e5032b91a9dc72b6cbb062b57d030",
+        "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/5f5148d61986b32299070e87fcd4a1ab3718eacf/skills/agents/game-narrative-director/SKILL.md"
+      },
+      {
+        "path": "genre-packs/roguelike/README.md",
+        "sha256": "eafca5c825fa1d0645d602198bf24234ca10ca67fe59e3c5b0194d54bd85beb1",
+        "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/5f5148d61986b32299070e87fcd4a1ab3718eacf/genre-packs/roguelike/README.md"
+      }
+    ]
+  },
+  {
+    "repo": "jame581/GodotPrompter",
+    "tier": "core",
+    "commit": "6da498d17031e7c1d8d518e27a148ea440d90341",
+    "roles": [
+      "主程序",
+      "Godot工程",
+      "主美术"
+    ],
+    "decision": "Godot实现主底座；按任务和实际版本加载，不默认套完整架构或绝对性能规则。",
+    "files": [
+      {
+        "path": "skills/player-controller/SKILL.md",
+        "sha256": "28ee7202622b367a61f4398c34e6ab91b68b9ea096006928293588b6bee7bcfd",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/player-controller/SKILL.md"
+      },
+      {
+        "path": "skills/state-machine/SKILL.md",
+        "sha256": "f3c6189143283e9cf9377e192abf2381597e67104d194f891489c228ed141852",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/state-machine/SKILL.md"
+      },
+      {
+        "path": "skills/resource-pattern/SKILL.md",
+        "sha256": "1058eba6a3388f698b52c3740d5d98ec8497ab2cce3e585cbda8623a686ec902",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/resource-pattern/SKILL.md"
+      },
+      {
+        "path": "skills/component-system/SKILL.md",
+        "sha256": "cf865e13a7514539031074e6cc039889ff9cf95d20e15fea913eeaa627429562",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/component-system/SKILL.md"
+      },
+      {
+        "path": "skills/input-handling/SKILL.md",
+        "sha256": "0c65cb5cdd171205a5110197b47570cf2ac86c26189d9616190e3fb1f5373e9c",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/input-handling/SKILL.md"
+      },
+      {
+        "path": "skills/animation-system/SKILL.md",
+        "sha256": "62bc11f1235cfc224f183ee8f807af9c65052b375d4cf0f50064ae2cd25273d8",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/animation-system/SKILL.md"
+      },
+      {
+        "path": "skills/assets-pipeline/SKILL.md",
+        "sha256": "24da553c08f80bd5294078843fa8c73c544c523df8e5d9814466fe5f8110f890",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/assets-pipeline/SKILL.md"
+      },
+      {
+        "path": "skills/godot-optimization/SKILL.md",
+        "sha256": "accadbb19d42b62127baad89b97333c125b4cff25df7c28069fb4b5d6d6be063",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/godot-optimization/SKILL.md"
+      },
+      {
+        "path": "skills/godot-testing/SKILL.md",
+        "sha256": "9ee92e4d063177c4fd7b20ee030fab7823d1f56c3c449f9b4465b99fd8e95c38",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/godot-testing/SKILL.md"
+      },
+      {
+        "path": "skills/export-pipeline/SKILL.md",
+        "sha256": "bec873eb7bdf300ff02edff33dee4658a88161f7e9b320b1fc6dd68fa52a3acf",
+        "url": "https://github.com/jame581/GodotPrompter/blob/6da498d17031e7c1d8d518e27a148ea440d90341/skills/export-pipeline/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "Freakling/Godot-Director",
+    "tier": "core",
+    "commit": "a77d34ab11bfe9b6af40546b0d58284ee9101113",
+    "roles": [
+      "主程序",
+      "试玩交付"
+    ],
+    "decision": "运行证据、可回放输入和项目记录；不原样安装hooks或人类包办数值规则。持续/并发输入由自有probe落实。",
+    "files": [
+      {
+        "path": "skills/godot-director/SKILL.md",
+        "sha256": "87a9eda7124509f01feb34a9096dab8fff3bf53d70556fae6fd24202c5a98479",
+        "url": "https://github.com/Freakling/Godot-Director/blob/a77d34ab11bfe9b6af40546b0d58284ee9101113/skills/godot-director/SKILL.md"
+      },
+      {
+        "path": "framework/tools/autoplay.gd",
+        "sha256": "7fc660217d47f89dd8c9f31602599052f7ab62934fb17ead574b96a115d8ef40",
+        "url": "https://github.com/Freakling/Godot-Director/blob/a77d34ab11bfe9b6af40546b0d58284ee9101113/framework/tools/autoplay.gd"
+      },
+      {
+        "path": "framework/tools/log_review.gd",
+        "sha256": "ae6f40236e2c3ec2e6130737ab7a5db5782ef791e1e97bda3dd32341cf9c9194",
+        "url": "https://github.com/Freakling/Godot-Director/blob/a77d34ab11bfe9b6af40546b0d58284ee9101113/framework/tools/log_review.gd"
+      },
+      {
+        "path": "framework/tools/play_log_base.gd",
+        "sha256": "287a155524dcce25311a81ee8c83a27a5719ddfb44107d390c5c858ce82b6068",
+        "url": "https://github.com/Freakling/Godot-Director/blob/a77d34ab11bfe9b6af40546b0d58284ee9101113/framework/tools/play_log_base.gd"
+      },
+      {
+        "path": "framework/tools/ui_capture.gd",
+        "sha256": "ff3da18853d691021cbb3434de8f094e276083b0f9fd6e223b659198e799be67",
+        "url": "https://github.com/Freakling/Godot-Director/blob/a77d34ab11bfe9b6af40546b0d58284ee9101113/framework/tools/ui_capture.gd"
+      }
+    ]
+  },
+  {
+    "repo": "abagames/agentic-gamedev-skills",
+    "tier": "core",
+    "commit": "4ed8d751d08b5c1be14ccca02ce0b9a9bea60593",
+    "roles": [
+      "主策划",
+      "战斗策划",
+      "数值策划",
+      "主美术",
+      "试玩交付"
+    ],
+    "decision": "玩法与证据迭代、反馈语义；保留复古/单键为可选预设，拒绝所有对象都动或固定色数。",
+    "files": [
+      {
+        "path": ".agents/skills/implementing-gameplay-invariants/SKILL.md",
+        "sha256": "57b5aa8c46b6b40ce350346d466964c1004489c2da29e3bc78213c4e939cc19a",
+        "url": "https://github.com/abagames/agentic-gamedev-skills/blob/4ed8d751d08b5c1be14ccca02ce0b9a9bea60593/.agents/skills/implementing-gameplay-invariants/SKILL.md"
+      },
+      {
+        "path": ".agents/skills/maximizing-game-feel/SKILL.md",
+        "sha256": "bb706fef53048eb7e7788bc9b80f40b46f6efe5cd5ff935da4e4345321aa3716",
+        "url": "https://github.com/abagames/agentic-gamedev-skills/blob/4ed8d751d08b5c1be14ccca02ce0b9a9bea60593/.agents/skills/maximizing-game-feel/SKILL.md"
+      },
+      {
+        "path": ".agents/skills/directing-game-visuals/SKILL.md",
+        "sha256": "ccfd8543784cbcaf605a8dfe1b22d79e5fec43a344e55926b6c33889d9ad4c49",
+        "url": "https://github.com/abagames/agentic-gamedev-skills/blob/4ed8d751d08b5c1be14ccca02ce0b9a9bea60593/.agents/skills/directing-game-visuals/SKILL.md"
+      },
+      {
+        "path": ".agents/skills/evaluating-gameplay-balance/SKILL.md",
+        "sha256": "dcc35bf2163660af360d8002af57ec0df4486471b0a5e9e7db3a381f7c359850",
+        "url": "https://github.com/abagames/agentic-gamedev-skills/blob/4ed8d751d08b5c1be14ccca02ce0b9a9bea60593/.agents/skills/evaluating-gameplay-balance/SKILL.md"
+      },
+      {
+        "path": ".agents/skills/refining-game-prototypes/SKILL.md",
+        "sha256": "beca18b6ea810825b17628ad2e616bae79c6f2158da10c55fecaa801271aed8d",
+        "url": "https://github.com/abagames/agentic-gamedev-skills/blob/4ed8d751d08b5c1be14ccca02ce0b9a9bea60593/.agents/skills/refining-game-prototypes/SKILL.md"
+      },
+      {
+        "path": ".agents/skills/running-headless-godot/SKILL.md",
+        "sha256": "23c17566beaaa3d3e3747ad6a8eca1850e9c44bc5e9fb6b549c1fa4fd784fb04",
+        "url": "https://github.com/abagames/agentic-gamedev-skills/blob/4ed8d751d08b5c1be14ccca02ce0b9a9bea60593/.agents/skills/running-headless-godot/SKILL.md"
+      },
+      {
+        "path": ".agents/skills/creating-godot-procedural-audio/SKILL.md",
+        "sha256": "76d8be82aabcff00f4d44158b2692d498c5e7ca40aefc20c88220d3c6ae854f6",
+        "url": "https://github.com/abagames/agentic-gamedev-skills/blob/4ed8d751d08b5c1be14ccca02ce0b9a9bea60593/.agents/skills/creating-godot-procedural-audio/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "Donchitos/Claude-Code-Game-Studios",
+    "tier": "method-reference",
+    "commit": "05ad7c8a5b8aa2aa86bbd3439ae7cf7295cac418",
+    "roles": [
+      "制作总控",
+      "主美术",
+      "主程序"
+    ],
+    "decision": "精简模式、任务归属和职责；不引入多层主管、虚构履历或逐章审批。",
+    "files": [
+      {
+        "path": ".claude/agents/art-director.md",
+        "sha256": "36fecf445d9bfac1af6702ca9ef229013f101bcf0626dcb273886397c975e1dd",
+        "url": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/05ad7c8a5b8aa2aa86bbd3439ae7cf7295cac418/.claude/agents/art-director.md"
+      },
+      {
+        "path": ".claude/agents/technical-artist.md",
+        "sha256": "fa0659ab3524a521c4296fbacffe5baec47fdb25e0abd2dbaeed4ab2d915afb5",
+        "url": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/05ad7c8a5b8aa2aa86bbd3439ae7cf7295cac418/.claude/agents/technical-artist.md"
+      },
+      {
+        "path": ".claude/agents/technical-director.md",
+        "sha256": "38a497947bd398f87acacbdc2a042ba54fa836722db589f6bbcdfa80a6f2773c",
+        "url": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/05ad7c8a5b8aa2aa86bbd3439ae7cf7295cac418/.claude/agents/technical-director.md"
+      },
+      {
+        "path": ".claude/agents/lead-programmer.md",
+        "sha256": "040cd3f0f4d310a0490a67bf75835d21dd589050cb1c6c5fa2837df9eb7a0c43",
+        "url": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/05ad7c8a5b8aa2aa86bbd3439ae7cf7295cac418/.claude/agents/lead-programmer.md"
+      }
+    ]
+  },
+  {
+    "repo": "threeaus/schell-game-design",
+    "tier": "method-reference",
+    "commit": "c40513feed28a05beb925d769f14837abb257cd5",
+    "roles": [
+      "主策划"
+    ],
+    "decision": "按需体验与循环问题；去掉每回复一阶段的门禁。",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "70e4bfeac858ac3a259dc8acf1374902ad7399fcd4fb5be6ee0c3953afeef2b6",
+        "url": "https://github.com/threeaus/schell-game-design/blob/c40513feed28a05beb925d769f14837abb257cd5/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "htdt/godogen",
+    "tier": "method-reference",
+    "commit": "40542b6c8efbdc40112c2b004fbaa6d67141846d",
+    "roles": [
+      "主程序",
+      "试玩交付"
+    ],
+    "decision": "运行证据和可玩交付；不强迫全部场景脚本生成或重复引入生成器。",
+    "files": [
+      {
+        "path": "prompts/runtime.md",
+        "sha256": "41f08aab1964fc218883478f8a4111cdbf3516437ea2a149538c8397f423f5a9",
+        "url": "https://github.com/htdt/godogen/blob/40542b6c8efbdc40112c2b004fbaa6d67141846d/prompts/runtime.md"
+      },
+      {
+        "path": "engines/godot-gdscript.md",
+        "sha256": "ac27c510305b0513cb6fe0fae4e277f488afdda15579561fb2158a119cdc1cc7",
+        "url": "https://github.com/htdt/godogen/blob/40542b6c8efbdc40112c2b004fbaa6d67141846d/engines/godot-gdscript.md"
+      }
+    ]
+  },
+  {
+    "repo": "thedivergentai/Game-Dev-Agentic-Skills",
+    "tier": "conditional",
+    "commit": "db004d74c40686ca2f7a35fe067b119a9cda593e",
+    "roles": [
+      "条件专项"
+    ],
+    "decision": "按实际版本和缺口查阅；不整体加载第二套master。",
+    "files": [
+      {
+        "path": "skills/godot-monte-carlo-balancer/SKILL.md",
+        "sha256": "5a775b8616c5c92c31154610697e9e480f0cdc42636bff79b71f2bee530147c2",
+        "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/blob/db004d74c40686ca2f7a35fe067b119a9cda593e/skills/godot-monte-carlo-balancer/SKILL.md"
+      },
+      {
+        "path": "skills/godot-agent-vision/SKILL.md",
+        "sha256": "7b1ca9a836923659e5d57e100400929b5bb84e1e96b3341bc19c1df63194f0a0",
+        "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/blob/db004d74c40686ca2f7a35fe067b119a9cda593e/skills/godot-agent-vision/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "apetrovCode/game-design-skills",
+    "tier": "conditional",
+    "commit": "b8bc2c4d99ccd6e8b2fb3a5fed63fec66dfce35c",
+    "roles": [
+      "条件专项",
+      "数值策划"
+    ],
+    "decision": "存在克制矩阵时使用图论；矩阵性质不等于真实战斗体验。",
+    "files": [
+      {
+        "path": "game-analysis/SKILL.md",
+        "sha256": "1af27652a2d095f4314836fbecb103149d4764f29ac0a1ccfe8d852879435903",
+        "url": "https://github.com/apetrovCode/game-design-skills/blob/b8bc2c4d99ccd6e8b2fb3a5fed63fec66dfce35c/game-analysis/SKILL.md"
+      },
+      {
+        "path": "game-redesign/SKILL.md",
+        "sha256": "79d3883049c9220993340bc08b4ee21022da2862b33b7f49d2f44a7e1afcb646",
+        "url": "https://github.com/apetrovCode/game-design-skills/blob/b8bc2c4d99ccd6e8b2fb3a5fed63fec66dfce35c/game-redesign/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "scenario-labs/skills",
+    "tier": "conditional",
+    "commit": "5429dea302ccc7edbce8ace9d5c1fb6852499540",
+    "roles": [
+      "主美术",
+      "条件资产服务"
+    ],
+    "decision": "主参考、资产族、动画与一致性制作方法；外部服务按实际连接和预算，Enterprise图像评分不是全局验收。",
+    "files": [
+      {
+        "path": "skills/scenario-game-assets/SKILL.md",
+        "sha256": "24399603a7aaab979601b330c1f1243b5aed10ce3fda9f7da7d0ad1f5553213e",
+        "url": "https://github.com/scenario-labs/skills/blob/5429dea302ccc7edbce8ace9d5c1fb6852499540/skills/scenario-game-assets/SKILL.md"
+      },
+      {
+        "path": "skills/scenario-sprite-animation/SKILL.md",
+        "sha256": "312cbdf2736a422604e090cf2cb3f73e9bcd6fac109ee9b7bbb44bd12ece6bac",
+        "url": "https://github.com/scenario-labs/skills/blob/5429dea302ccc7edbce8ace9d5c1fb6852499540/skills/scenario-sprite-animation/SKILL.md"
+      },
+      {
+        "path": "skills/scenario-consistency/SKILL.md",
+        "sha256": "4c0f0b398199f94169db0614b7406710a01f86bc5a4d3b1a7fc9bd69a28d5d47",
+        "url": "https://github.com/scenario-labs/skills/blob/5429dea302ccc7edbce8ace9d5c1fb6852499540/skills/scenario-consistency/SKILL.md"
+      },
+      {
+        "path": "skills/scenario-quality-gate/SKILL.md",
+        "sha256": "3d9065d633217a888fb9e4784fcabd16a2df4439cb9b1496efaa23a1a34577ee",
+        "url": "https://github.com/scenario-labs/skills/blob/5429dea302ccc7edbce8ace9d5c1fb6852499540/skills/scenario-quality-gate/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "bunhine0452/ai-game-designer",
+    "tier": "method-reference-update",
+    "commit": "e5ae0b776b8fe307a4a479a3acd45205de526e86",
+    "roles": [
+      "主策划",
+      "数值策划",
+      "关卡策划",
+      "试玩交付"
+    ],
+    "decision": "吸收可推翻的体验假设、分段诊断与试玩问题；剔除通用情绪评分、固定峰谷比例及行为代理自动加减分。",
+    "files": [
+      {
+        "path": "plugins/game-designer/skills/game-design/SKILL.md",
+        "sha256": "ceda4486ec9c6bcc51bc3e2b2c060841b9068e3bf1ff9468dcc9ca9a52470189",
+        "url": "https://github.com/bunhine0452/ai-game-designer/blob/e5ae0b776b8fe307a4a479a3acd45205de526e86/plugins/game-designer/skills/game-design/SKILL.md"
+      },
+      {
+        "path": "plugins/game-designer/skills/design-review/references/fun-diagnosis.md",
+        "sha256": "5d9147596c2c46a3de06d1633a6901c71fc4911fd5e091c2a74d8d8b6b005773",
+        "url": "https://github.com/bunhine0452/ai-game-designer/blob/e5ae0b776b8fe307a4a479a3acd45205de526e86/plugins/game-designer/skills/design-review/references/fun-diagnosis.md"
+      },
+      {
+        "path": "plugins/game-designer/skills/fun-curve/references/measuring-fun.md",
+        "sha256": "bfdb18ccdd786e1aae024002aebbc6712d67e54fa4a3fd400a77da9b29d42f34",
+        "url": "https://github.com/bunhine0452/ai-game-designer/blob/e5ae0b776b8fe307a4a479a3acd45205de526e86/plugins/game-designer/skills/fun-curve/references/measuring-fun.md"
+      },
+      {
+        "path": "plugins/game-designer/skills/fun-curve/references/what-makes-it-fun.md",
+        "sha256": "41016c2f18f24a6ba231ec550b317706823ee583352a27897019aab0cf1ffdce",
+        "url": "https://github.com/bunhine0452/ai-game-designer/blob/e5ae0b776b8fe307a4a479a3acd45205de526e86/plugins/game-designer/skills/fun-curve/references/what-makes-it-fun.md"
+      }
+    ]
+  },
+  {
+    "repo": "Ddrubok/bettermakegame",
+    "tier": "method-reference-update",
+    "commit": "814c5c714df743d6625ee037391a6c25f1d67294",
+    "roles": [
+      "战斗策划",
+      "主美术",
+      "主程序",
+      "表现制作"
+    ],
+    "decision": "吸收情境诊断、事件反馈链、输入/规则/表现/时钟的区分与复位；按任务取用，不把技术库变成全量清单。",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "02a95d9f8209cdeac0c38e765ef82d0e20415fad73a2b82e87d4de80e94e0a0a",
+        "url": "https://github.com/Ddrubok/bettermakegame/blob/814c5c714df743d6625ee037391a6c25f1d67294/SKILL.md"
+      },
+      {
+        "path": "references/game-feel-selection.md",
+        "sha256": "f0f1bc64fa378392ba4a385e7cfcc0bcef60f9ed14914288b39d11ccd69d5580",
+        "url": "https://github.com/Ddrubok/bettermakegame/blob/814c5c714df743d6625ee037391a6c25f1d67294/references/game-feel-selection.md"
+      },
+      {
+        "path": "references/gameplay-polish.md",
+        "sha256": "11438d0b2a195c112234d43d012f4fdbc7cf63d144896eed90b1f7c316b0c069",
+        "url": "https://github.com/Ddrubok/bettermakegame/blob/814c5c714df743d6625ee037391a6c25f1d67294/references/gameplay-polish.md"
+      },
+      {
+        "path": "references/feedback-flow-techniques.md",
+        "sha256": "8c886bb0cc7511131c346bb3dd56bbf5a96be1486acb58d3f124b57a63f3ef39",
+        "url": "https://github.com/Ddrubok/bettermakegame/blob/814c5c714df743d6625ee037391a6c25f1d67294/references/feedback-flow-techniques.md"
+      }
+    ]
+  },
+  {
+    "repo": "openai/plugins",
+    "tier": "web-method",
+    "commit": "0722921d5542fc593105c27bd52630babd8b8c2a",
+    "roles": [
+      "主程序",
+      "主美术",
+      "试玩交付"
+    ],
+    "decision": "Web分流、运行状态/输入边界、Phaser架构、游戏UI和浏览器试玩；不继承第二总控、固定HUD比例或全DOM规定。",
+    "files": [
+      {
+        "path": "plugins/game-studio/references/phaser-architecture.md",
+        "sha256": "c7c5b4c611d5c7aa40349a49d6fc37fa52e13d6c326088a662d55b717db877ae",
+        "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/game-studio/references/phaser-architecture.md"
+      },
+      {
+        "path": "plugins/game-studio/skills/game-playtest/SKILL.md",
+        "sha256": "413f2453c602678962fab62446144f2929fcd5b9239f209c7889cc592d2b5be8",
+        "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/game-studio/skills/game-playtest/SKILL.md"
+      },
+      {
+        "path": "plugins/game-studio/skills/game-ui-frontend/SKILL.md",
+        "sha256": "cd017fe0761207dcfd801f236490896cbf1cd6627ee267c801a19c7c780b7a01",
+        "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/game-studio/skills/game-ui-frontend/SKILL.md"
+      },
+      {
+        "path": "plugins/game-studio/skills/phaser-2d-game/SKILL.md",
+        "sha256": "f740df62cb4c6c0f7f5457be4f860d9d163f4cd1df78326c5a61de03d9d7efb8",
+        "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/game-studio/skills/phaser-2d-game/SKILL.md"
+      },
+      {
+        "path": "plugins/game-studio/skills/web-game-foundations/SKILL.md",
+        "sha256": "ef35c1954fa07d10673c1a5a7749656319494fd0675dd2be9671e2dd3cbd7e1b",
+        "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/game-studio/skills/web-game-foundations/SKILL.md"
+      },
+      {
+        "path": "plugins/game-studio/skills/sprite-pipeline/SKILL.md",
+        "sha256": "eaaca5ef3faef575164e0775394980318b5561ba54fe7552dbe41971717cc7fc",
+        "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/game-studio/skills/sprite-pipeline/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "openai/skills",
+    "tier": "web-method",
+    "commit": "0ed635aad23fb73b98f75e0f99f407ffcaeba4ea",
+    "roles": [
+      "主程序",
+      "主美术",
+      "试玩交付"
+    ],
+    "decision": "历史快照与短段输入/快照/画面迭代方法；当前精选目录已移除，不复制计时器包装或客户端代码。",
+    "files": [
+      {
+        "path": "skills/.curated/develop-web-game/SKILL.md",
+        "sha256": "4586330e97c99581f37798c179a71c62030fc20befa6de3e3ccb96d1adead9c7",
+        "url": "https://github.com/openai/skills/blob/0ed635aad23fb73b98f75e0f99f407ffcaeba4ea/skills/.curated/develop-web-game/SKILL.md"
+      },
+      {
+        "path": "skills/.curated/develop-web-game/scripts/web_game_playwright_client.js",
+        "sha256": "e95c3bcbdc0d15eb08fd3a6021283ec32f715b51f1e5847d3db20df526be5996",
+        "url": "https://github.com/openai/skills/blob/0ed635aad23fb73b98f75e0f99f407ffcaeba4ea/skills/.curated/develop-web-game/scripts/web_game_playwright_client.js"
+      }
+    ]
+  },
+  {
+    "repo": "phaserjs/phaser",
+    "tier": "web-method",
+    "commit": "02d8931b626d9764c133cbb3fbf99966c03c757c",
+    "roles": [
+      "主程序",
+      "主美术",
+      "试玩交付"
+    ],
+    "decision": "官方Phaser 4配置、场景生命周期、加载和缩放知识；按实际项目版本加载，不强制升级。",
+    "files": [
+      {
+        "path": "skills/game-setup-and-config/SKILL.md",
+        "sha256": "d93abdb3123d74583a6792081c54a90cd8f0e8d3ddeee476d1e96a401b9f12a9",
+        "url": "https://github.com/phaserjs/phaser/blob/02d8931b626d9764c133cbb3fbf99966c03c757c/skills/game-setup-and-config/SKILL.md"
+      },
+      {
+        "path": "skills/loading-assets/SKILL.md",
+        "sha256": "2ba246be24e434d3647dd62cd1b51ac70258a57c1963b97a960a80e1aca8b638",
+        "url": "https://github.com/phaserjs/phaser/blob/02d8931b626d9764c133cbb3fbf99966c03c757c/skills/loading-assets/SKILL.md"
+      },
+      {
+        "path": "skills/scale-and-responsive/SKILL.md",
+        "sha256": "32ddfb9ea66ff2a3640df7adf40d1b0173560bb94737ac79405e09a43cd70e8a",
+        "url": "https://github.com/phaserjs/phaser/blob/02d8931b626d9764c133cbb3fbf99966c03c757c/skills/scale-and-responsive/SKILL.md"
+      },
+      {
+        "path": "skills/scenes/SKILL.md",
+        "sha256": "31a07e16634d7b49e33cdb681576e158037d4856d40aaa8f7177d662da47cfa8",
+        "url": "https://github.com/phaserjs/phaser/blob/02d8931b626d9764c133cbb3fbf99966c03c757c/skills/scenes/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "ybuild-ai/ai-game-art-pipeline-skill",
+    "tier": "art-production-method",
+    "commit": "ed4a2ce1a94370d5962c7d079cd9404a863e02c7",
+    "roles": [
+      "主美术",
+      "主程序",
+      "战斗策划"
+    ],
+    "decision": "按运行用途选生成/加工路线、主参考与接触表；不继承固定洋红抠色、最大连通域删除、强制网格或固定参数。",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "7b7e78d5fe7153a7b8ddf6c2b1d70af7d21484c9fd8d9df23bfb99039d034eab",
+        "url": "https://github.com/ybuild-ai/ai-game-art-pipeline-skill/blob/ed4a2ce1a94370d5962c7d079cd9404a863e02c7/SKILL.md"
+      },
+      {
+        "path": "references/battle-sprites.md",
+        "sha256": "f1d670daf0843e5f5d542fa02fc1b616a20fa3783e2fdf10ac21bd5cf578a941",
+        "url": "https://github.com/ybuild-ai/ai-game-art-pipeline-skill/blob/ed4a2ce1a94370d5962c7d079cd9404a863e02c7/references/battle-sprites.md"
+      }
+    ]
+  },
+  {
+    "repo": "aigengame/aseprite-automation",
+    "tier": "art-production-method",
+    "commit": "26053306efddfb72bb65f8f288534659724db0fc",
+    "roles": [
+      "主美术",
+      "主程序",
+      "战斗策划"
+    ],
+    "decision": "保留可编辑源、检查真实schema、确定性导出与消费分界；可选SPA/Aseprite，未安装执行。",
+    "files": [
+      {
+        "path": "skills/spa/SKILL.md",
+        "sha256": "1360d6ca6f62f8ea7ff231eacc64341d7c95fc8448c1c2831747bd61c0d3240f",
+        "url": "https://github.com/aigengame/aseprite-automation/blob/26053306efddfb72bb65f8f288534659724db0fc/skills/spa/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "hyhy111/gam-skills",
+    "tier": "art-production-method",
+    "commit": "a2e1d6cbe72d95ff4d0845344d06df0f3ed86766",
+    "roles": [
+      "主美术",
+      "主程序",
+      "战斗策划"
+    ],
+    "decision": "帧序/裁切偏移/实际时长与Godot消费配合；不继承固定背景、16:9或逐步询问门禁。",
+    "files": [
+      {
+        "path": "gam-export/SKILL.md",
+        "sha256": "3cbc0c43ff3951683fab31127051ee29044726ee1a437ba5aabb9a0556ea00e8",
+        "url": "https://github.com/hyhy111/gam-skills/blob/a2e1d6cbe72d95ff4d0845344d06df0f3ed86766/gam-export/SKILL.md"
+      },
+      {
+        "path": "gam-pic-prompt/SKILL.md",
+        "sha256": "feaa0b636311ffb4d84f565d1157b6989e1989268c9753b37d474d643ba14887",
+        "url": "https://github.com/hyhy111/gam-skills/blob/a2e1d6cbe72d95ff4d0845344d06df0f3ed86766/gam-pic-prompt/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "layerai/skills",
+    "tier": "art-production-method",
+    "commit": "f80eb5d4c5dc69e1878dd1986e77a983a139b2c3",
+    "roles": [
+      "主美术",
+      "主程序",
+      "战斗策划"
+    ],
+    "decision": "九宫格设计、图标语法、参考集与身份分开；不移植Layer服务调用、付费门禁或透明一律失败断言。",
+    "files": [
+      {
+        "path": "plugins/layer/skills/layer-art-direction/SKILL.md",
+        "sha256": "475f22b8467e07e48b3a724dd4c5e3be9992663b931c4d2ae87a3d1b730a862c",
+        "url": "https://github.com/layerai/skills/blob/f80eb5d4c5dc69e1878dd1986e77a983a139b2c3/plugins/layer/skills/layer-art-direction/SKILL.md"
+      },
+      {
+        "path": "plugins/layer/skills/layer-game-ui/SKILL.md",
+        "sha256": "01b0b17023185211f89f8fc1fae33f95d6a154c21d8e3124cf2637a02c2f6dd6",
+        "url": "https://github.com/layerai/skills/blob/f80eb5d4c5dc69e1878dd1986e77a983a139b2c3/plugins/layer/skills/layer-game-ui/SKILL.md"
+      },
+      {
+        "path": "plugins/layer/skills/layer-reference-sets/SKILL.md",
+        "sha256": "2f826e2f7ed070ca2eebd3861d46047054d48274d778009213ea8a2ce9281413",
+        "url": "https://github.com/layerai/skills/blob/f80eb5d4c5dc69e1878dd1986e77a983a139b2c3/plugins/layer/skills/layer-reference-sets/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "softmarshmallow/stage-gen",
+    "tier": "art-production-method",
+    "commit": "d6dd92f8c6877c5389e4d1223391b228eaa02d63",
+    "roles": [
+      "主美术",
+      "主程序",
+      "战斗策划"
+    ],
+    "decision": "来源与可重建产物、锚点不能从bbox偷换、UI缩放/状态分类；不引入FX调度器或将规划内容称已实现。",
+    "files": [
+      {
+        "path": ".agents/skills/asset-pipeline/SKILL.md",
+        "sha256": "d3a9b1724f2a2b3e56125e58039cabb48fc7204b62956ba427577a88d87e2406",
+        "url": "https://github.com/softmarshmallow/stage-gen/blob/d6dd92f8c6877c5389e4d1223391b228eaa02d63/.agents/skills/asset-pipeline/SKILL.md"
+      },
+      {
+        "path": "docs/decisions/0047-a-bbox-edge-is-not-an-anchor.md",
+        "sha256": "12bb2770e4f903a9ea11d7a89b607df78182eb672f8251ba93dfcbef47f5a20d",
+        "url": "https://github.com/softmarshmallow/stage-gen/blob/d6dd92f8c6877c5389e4d1223391b228eaa02d63/docs/decisions/0047-a-bbox-edge-is-not-an-anchor.md"
+      },
+      {
+        "path": "docs/terrain-atlas-provenance.md",
+        "sha256": "6ecf1f1bca57798d4389816f20eff363ef8b595d8dd9563dd305dae70b6e5951",
+        "url": "https://github.com/softmarshmallow/stage-gen/blob/d6dd92f8c6877c5389e4d1223391b228eaa02d63/docs/terrain-atlas-provenance.md"
+      },
+      {
+        "path": "godot/games/_shared/docs/formats/ui-atlas.md",
+        "sha256": "cacc66b0c96190f689cad3380dec6dc02103cf1ffc3c0f4f43950a1cfd9adb55",
+        "url": "https://github.com/softmarshmallow/stage-gen/blob/d6dd92f8c6877c5389e4d1223391b228eaa02d63/godot/games/_shared/docs/formats/ui-atlas.md"
+      }
+    ]
+  },
+  {
+    "repo": "JohnKinyanjui/sprite-maker",
+    "tier": "art-production-method",
+    "commit": "9de73a6136a1a045af2e8769349fbadc17dbef69",
+    "roles": [
+      "主美术",
+      "主程序",
+      "战斗策划"
+    ],
+    "decision": "角色主图/锚点与可编辑动画路径；不继承相似度自动艺术通过、强制全骨骼或应用内MCP。",
+    "files": [
+      {
+        "path": "src-tauri/resources/skills/sprite-director/SKILL.md",
+        "sha256": "0f9582a460e79599e61bbc6cd30d004286f4bb5cdc713c760056295600d09fb9",
+        "url": "https://github.com/JohnKinyanjui/sprite-maker/blob/9de73a6136a1a045af2e8769349fbadc17dbef69/src-tauri/resources/skills/sprite-director/SKILL.md"
+      },
+      {
+        "path": "src-tauri/src/pipeline/character_contract.rs",
+        "sha256": "0bb24554818ad223903433f83768f08d2a8491e8d77bc4818acbe97160cea4c2",
+        "url": "https://github.com/JohnKinyanjui/sprite-maker/blob/9de73a6136a1a045af2e8769349fbadc17dbef69/src-tauri/src/pipeline/character_contract.rs"
+      }
+    ]
+  },
+  {
+    "repo": "op7418/guizang-game-skill",
+    "tier": "conditional-production-method",
+    "commit": "6001e56e1eaa60be49e5aa4ef81d08b746a1b4e2",
+    "roles": [
+      "主程序",
+      "主美术",
+      "关卡策划",
+      "试玩交付"
+    ],
+    "decision": "按需吸收交付路线、开发/发行版行为对照、运行诊断、VFX/声音、异步任务恢复与3D动作接入；不复制输入/打包脚本、不继承固定战斗与审美规则。",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "6686cacd9e047c5ba9330694d35642206fa770f9bd0d005b438a1470bd8f934d",
+        "url": "https://github.com/op7418/guizang-game-skill/blob/6001e56e1eaa60be49e5aa4ef81d08b746a1b4e2/SKILL.md"
+      },
+      {
+        "path": "references/assets.md",
+        "sha256": "87038f916758d9dbfc142fedbfbb342b119d6b6c67506a967c69a8cdd2e4f282",
+        "url": "https://github.com/op7418/guizang-game-skill/blob/6001e56e1eaa60be49e5aa4ef81d08b746a1b4e2/references/assets.md"
+      },
+      {
+        "path": "references/characters-animation.md",
+        "sha256": "4e01b76be06b503e796ab0ba85332b31036aec3737316b704da9e1a09229f1b7",
+        "url": "https://github.com/op7418/guizang-game-skill/blob/6001e56e1eaa60be49e5aa4ef81d08b746a1b4e2/references/characters-animation.md"
+      },
+      {
+        "path": "references/combat-feel.md",
+        "sha256": "3ef8ad96fea46ba8632b45583e07b319e0663d68723a4afc79871e121eff39fc",
+        "url": "https://github.com/op7418/guizang-game-skill/blob/6001e56e1eaa60be49e5aa4ef81d08b746a1b4e2/references/combat-feel.md"
+      },
+      {
+        "path": "references/packaging.md",
+        "sha256": "bfd1f94a9caf944d15eb9dc4f0e5dcfb178afed70c2c1ed00768a02b4e82fd29",
+        "url": "https://github.com/op7418/guizang-game-skill/blob/6001e56e1eaa60be49e5aa4ef81d08b746a1b4e2/references/packaging.md"
+      },
+      {
+        "path": "references/pitfalls.md",
+        "sha256": "0db2d6f838bdcdaa5344324ed0073a6e3738742306d60db599c3207eb4d433a5",
+        "url": "https://github.com/op7418/guizang-game-skill/blob/6001e56e1eaa60be49e5aa4ef81d08b746a1b4e2/references/pitfalls.md"
+      },
+      {
+        "path": "references/vfx-ui-audio.md",
+        "sha256": "0e9d93e1e1c6970f685bf67d91e6d7da807fd6f1ec66722d07523209a1a626c2",
+        "url": "https://github.com/op7418/guizang-game-skill/blob/6001e56e1eaa60be49e5aa4ef81d08b746a1b4e2/references/vfx-ui-audio.md"
+      }
+    ]
+  },
+  {
+    "repo": "Justin-sky/game-feel-skill",
+    "commit": "8312c58d52e3cbfe1bd3995e2d1bb4791f65943c",
+    "roles": [
+      "战斗"
+    ],
+    "tier": "design-method",
+    "decision": "把一次接触的双方恢复时间、下次命中和击退距离放到一张表。加入现有战斗规格，保留按动作取消与不同停顿的真实规则。",
+    "files": [
+      {
+        "path": "skills/game-feel/scripts/tune.py",
+        "sha256": "1ff71eef5017d53388fcaaa682095104d86432d164acbc84090c4be2bdfd6f0a",
+        "url": "https://github.com/Justin-sky/game-feel-skill/blob/8312c58d52e3cbfe1bd3995e2d1bb4791f65943c/skills/game-feel/scripts/tune.py"
+      }
+    ]
+  },
+  {
+    "repo": "TheIrumStudio/indie-game-skills",
+    "commit": "17ba5121f9607f1a00124065bcb58c9445d32eda",
+    "roles": [
+      "数值"
+    ],
+    "tier": "design-method",
+    "decision": "combat-balance-audit 先写目标区间和原因，再从真实伤害和战斗结束路径取日志，按同种子对照。保留理论DPS模型，用实战日志解释偏差。",
+    "files": [
+      {
+        "path": "plugins/combat-balance-audit/skills/combat-balance-audit/SKILL.md",
+        "sha256": "877b0b9495a2b2864ea31255967db5c4494173d5a441391fe43d5d713eb35e7d",
+        "url": "https://github.com/TheIrumStudio/indie-game-skills/blob/17ba5121f9607f1a00124065bcb58c9445d32eda/plugins/combat-balance-audit/skills/combat-balance-audit/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "66ly/godot-playtest-lab",
+    "commit": "5afd5b891c55adc59490806bb8ba5945bb486edf",
+    "roles": [
+      "试玩"
+    ],
+    "tier": "design-method",
+    "decision": "先检查同进程重开与新进程的相同输入是否一致，再做策略和版本配对。需要每个项目自己的适配器，模拟结果不能代替真人偏好。",
+    "files": [
+      {
+        "path": "docs/adapter.md",
+        "sha256": "a2058bc8bae02250dd3646191c8672d29fa6da068ccb5b42c91de98443916720",
+        "url": "https://github.com/66ly/godot-playtest-lab/blob/5afd5b891c55adc59490806bb8ba5945bb486edf/docs/adapter.md"
+      }
+    ]
+  },
+  {
+    "repo": "Gazelle221B/interesting-decisions-agent-skills",
+    "commit": "7a37eb8bc4dfd284e471ad2b0877da1c3b2907bb",
+    "roles": [
+      "系统"
+    ],
+    "tier": "design-method",
+    "decision": "挑一个选择，比较至少两个可达局面，列出等待的后果和玩家当时知道的信息。少数样本只能揭示支配策略嫌疑。",
+    "files": [
+      {
+        "path": "skills/decision-design/SKILL.md",
+        "sha256": "999effde1a7b0b842f254177817be71e7a0f10b2bb551d893a04ea8efcea0457",
+        "url": "https://github.com/Gazelle221B/interesting-decisions-agent-skills/blob/7a37eb8bc4dfd284e471ad2b0877da1c3b2907bb/skills/decision-design/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "P40-traveler/2Danimation-skill",
+    "commit": "93ad322e03b3adf6c8dc789a2f53133e7c21498a",
+    "roles": [
+      "角色"
+    ],
+    "tier": "design-method",
+    "decision": "先拆件再拼回站姿，先补共用关节底面，再针对关键姿势补转面。工具给出IK与深度合成基础，仍需画缺失面。横版价值最大。",
+    "files": [
+      {
+        "path": "pixel-sideview-char-anim/SKILL.md",
+        "sha256": "53db952efca88ea6f59b47d3b10630aee961a0e00243d37418197a963e4f31ff",
+        "url": "https://github.com/P40-traveler/2Danimation-skill/blob/93ad322e03b3adf6c8dc789a2f53133e7c21498a/pixel-sideview-char-anim/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "francosae/maneki-vfx",
+    "commit": "38e2a71403ebbf30bab5836360419b0c7c5a9a32",
+    "roles": [
+      "Godot"
+    ],
+    "tier": "design-method",
+    "decision": "时间轴分层描述效果，先看分帧图再回游戏。插件含检查、生成与预热接口，震屏和停顿由游戏决定是否响应。先试同一招在密集战斗下的表现。",
+    "files": [
+      {
+        "path": "addons/maneki_vfx/maneki_vfx.gd",
+        "sha256": "5509b70b40db8c768bf061c784827990faf5db001d5bde0ea80f67e30bdd09eb",
+        "url": "https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/addons/maneki_vfx/maneki_vfx.gd"
+      }
+    ]
+  },
+  {
+    "repo": "SkybirdCity/sprite-calibrator",
+    "commit": "23b6a4808202f440c924f9ad622c2adcaa21868f",
+    "roles": [
+      "加工"
+    ],
+    "tier": "design-method",
+    "decision": "边界连通去底与前后对照可作辅助。开口与半透明边缘需复核，躯干估计不能替换作者锚点。",
+    "files": [
+      {
+        "path": "sprite_calibrator/core.py",
+        "sha256": "4ad231b480edae18087e0a7fe1e5aaa1a16320fef74c5efb1214373fe6e636f5",
+        "url": "https://github.com/SkybirdCity/sprite-calibrator/blob/23b6a4808202f440c924f9ad622c2adcaa21868f/sprite_calibrator/core.py"
+      }
+    ]
+  },
+  {
+    "repo": "cayden970207/nb3-pixel-character-craft",
+    "commit": "519beae0b306bdc26e19b371b8ad16fd8456d641",
+    "roles": [
+      "像素"
+    ],
+    "tier": "design-method",
+    "decision": "借用灰模动作模板锁方向、轮廓与格位，再做外观。其模型与特定像素模板不直接套给我们的GPT Image。",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1c19eed206ef06a806a8445ed7369409f985f8ea146963cd14e802b0107b8d1c",
+        "url": "https://github.com/cayden970207/nb3-pixel-character-craft/blob/519beae0b306bdc26e19b371b8ad16fd8456d641/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "ndragun92/gamedev-craft",
+    "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+    "roles": [
+      "遭遇"
+    ],
+    "tier": "design-method",
+    "decision": "普通镜头下同时回看一次意外胜利和一次失败，标出最早可见提示、锁定、伤害和恢复。不采用默认前摇秒数。",
+    "files": [
+      {
+        "path": "skills/gamedev-craft-encounters/SKILL.md",
+        "sha256": "c777a564829aef077ff7b129582cf216bf51aece2f3899781326c6a9c98f9288",
+        "url": "https://github.com/ndragun92/gamedev-craft/blob/7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5/skills/gamedev-craft-encounters/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "tchrlton/agentic-gamedev-toolkit",
+    "commit": "1367924c94c53a395b6b7416602629cde3bd56c7",
+    "roles": [
+      "交互"
+    ],
+    "tier": "design-method",
+    "decision": "按同一操作分别查已接受、拒绝、待确认的首个可见信号。对排队技能、冷却、商店尤其有效。",
+    "files": [
+      {
+        "path": "skills/action-feedback/SKILL.md",
+        "sha256": "a686460bab28e22043f82dbce40a2f4b46a757614a001321929a43fdf3e1960b",
+        "url": "https://github.com/tchrlton/agentic-gamedev-toolkit/blob/1367924c94c53a395b6b7416602629cde3bd56c7/skills/action-feedback/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "threeaus/minigame-skills",
+    "commit": "57916c49b0c7f1adb537576afcc9c667a407b184",
+    "roles": [
+      "教学"
+    ],
+    "tier": "design-method",
+    "decision": "在隔离的新档中故意不动和做错一次，观察提示如何出现、何时撤掉。无需引入整套阶段审批。",
+    "files": [
+      {
+        "path": "minigame-qa/SKILL.md",
+        "sha256": "d659d03944b07dbc2781c49532c2d95b81b613bc85162325d73003669e9aa475",
+        "url": "https://github.com/threeaus/minigame-skills/blob/57916c49b0c7f1adb537576afcc9c667a407b184/minigame-qa/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "jdconley/game-craft-skills",
+    "commit": "751b556b2dc80cf2ac9404ee97a3145dd1618ef0",
+    "roles": [
+      "首局"
+    ],
+    "tier": "design-method",
+    "decision": "把预告片最希望展示的动作提前做成安全可尝试的情境，减少开场的无意义步骤。具体秒数按作品决定。",
+    "files": [
+      {
+        "path": "skills/first-session/SKILL.md",
+        "sha256": "e4a89586085b8854c312753bd3a6f24c0be51d4efb5e762feacf7d5a7cc68351",
+        "url": "https://github.com/jdconley/game-craft-skills/blob/751b556b2dc80cf2ac9404ee97a3145dd1618ef0/skills/first-session/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "gamedev-superpowers/gamedev-superpowers",
+    "commit": "b25a246a2a94e122dd2988f034f4fb7796c7cf47",
+    "roles": [
+      "视觉回归"
+    ],
+    "tier": "design-method",
+    "decision": "静止机位检查闪烁和前后像素差，先排除设计内的粒子、动态光照与时间差。按需借工具。",
+    "files": [
+      {
+        "path": "data/verify/scripts/flicker.py",
+        "sha256": "f9593da6b652568800553a5598037b4c3488f402b7d31dee1b5ae1910d7113e6",
+        "url": "https://github.com/gamedev-superpowers/gamedev-superpowers/blob/b25a246a2a94e122dd2988f034f4fb7796c7cf47/data/verify/scripts/flicker.py"
+      }
+    ]
+  },
+  {
+    "repo": "owoevan-dev/sfx-skill",
+    "commit": "c28bc08c4242a95b73c959f5f8fca47b953f7ab7",
+    "roles": [
+      "音效"
+    ],
+    "tier": "design-method",
+    "decision": "分层配方、试听与单层修改有助于迭代格挡、破甲、拾取声。尚未渲染试听，保留现有声音来源与混音约定。",
+    "files": [
+      {
+        "path": "skills/sound-effects/SKILL.md",
+        "sha256": "6928ce65df1cd98e6f47cd9c6580f4a8db1aae368eaa08824ad638b0daaa412c",
+        "url": "https://github.com/owoevan-dev/sfx-skill/blob/c28bc08c4242a95b73c959f5f8fca47b953f7ab7/skills/sound-effects/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "dominonotesexpert/concept-to-godot-pixel-scene",
+    "commit": "638cf41d339d3627563bd96e25e3a69ddb8f88ae",
+    "roles": [
+      "场景"
+    ],
+    "tier": "design-method",
+    "decision": "把概念画拆成可编辑的环境与对象子场景，按需组合天气和遮挡。物体分离质量与实际运行成本还需验证。",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "5117b86b9194772c86f76017b1e2d90148c6130a55e8fdb285615bb2180b1798",
+        "url": "https://github.com/dominonotesexpert/concept-to-godot-pixel-scene/blob/638cf41d339d3627563bd96e25e3a69ddb8f88ae/SKILL.md"
+      }
+    ]
+  },
+  {
+    "repo": "Justin-sky/experience-engine-skill",
+    "commit": "9bf1a6a90fc91aa44d1be35c13c038010c860675",
+    "roles": [
+      "体验设计"
+    ],
+    "tier": "design-method",
+    "decision": "按机制、玩家能动性和动机等问题选择方法。与现有体验模块覆盖较多，按具体问题取用，保留现有主策划入口。",
+    "files": [
+      {
+        "path": "skills/experience-engine/SKILL.md",
+        "sha256": "38e8fd4040e26020962f47d8e30007f64c9aa76b7439c420d9bff2e9fd6fffba",
+        "url": "https://github.com/Justin-sky/experience-engine-skill/blob/9bf1a6a90fc91aa44d1be35c13c038010c860675/skills/experience-engine/SKILL.md"
+      }
+    ]
+  }
+]

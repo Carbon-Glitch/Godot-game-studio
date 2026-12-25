@@ -1,0 +1,82 @@
+{
+  "seed": 42,
+  "frames": 125,
+  "sample_every": 15,
+  "events": [
+    {
+      "frame": 5,
+      "action": "move_right",
+      "pressed": true
+    },
+    {
+      "frame": 16,
+      "action": "attack",
+      "pressed": true
+    },
+    {
+      "frame": 17,
+      "action": "attack",
+      "pressed": false
+    },
+    {
+      "frame": 20,
+      "mouse_position": [
+        250,
+        160
+      ]
+    },
+    {
+      "frame": 25,
+      "mouse_button": "left",
+      "pressed": true
+    },
+    {
+      "frame": 26,
+      "mouse_button": "left",
+      "pressed": false
+    },
+    {
+      "frame": 35,
+      "action": "move_right",
+      "pressed": false
+    },
+    {
+      "frame": 40,
+      "action": "attack",
+      "pressed": true
+    },
+    {
+      "frame": 41,
+      "action": "attack",
+      "pressed": false
+    },
+    {
+      "frame": 60,
+      "action": "move_right",
+      "pressed": true
+    },
+    {
+      "frame": 60,
+      "action": "dash",
+      "pressed": true
+    },
+    {
+      "frame": 61,
+      "action": "dash",
+      "pressed": false
+    },
+    {
+      "frame": 72,
+      "action": "move_right",
+      "pressed": false
+    }
+  ],
+  "assertions": [
+    {
+      "frame": 120,
+      "path": "player.attacks",
+      "op": "eq",
+      "value": 2
+    }
+  ]
+}

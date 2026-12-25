@@ -1,0 +1,83 @@
+{
+  "kind": "paired_observations",
+  "before": "damage7",
+  "after": "damage6",
+  "targets": {
+    "enemy.hp": [
+      0,
+      0
+    ],
+    "player.attacks": [
+      2,
+      2
+    ]
+  },
+  "groups": {
+    "range": {
+      "two-strikes": {
+        "enemy.hp": {
+          "n": 2,
+          "median_delta": 2.0,
+          "outside_after": 2
+        },
+        "player.attacks": {
+          "n": 2,
+          "median_delta": 0.0,
+          "outside_after": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "pair": {
+        "seed": 41,
+        "strategy": "two-strikes",
+        "scene": "range",
+        "a": "a41.json",
+        "b": "b41.json"
+      },
+      "metrics": {
+        "enemy.hp": {
+          "before": 0.0,
+          "after": 2.0,
+          "delta": 2.0,
+          "inside_before": true,
+          "inside_after": false
+        },
+        "player.attacks": {
+          "before": 2,
+          "after": 2,
+          "delta": 0,
+          "inside_before": true,
+          "inside_after": true
+        }
+      }
+    },
+    {
+      "pair": {
+        "seed": 42,
+        "strategy": "two-strikes",
+        "scene": "range",
+        "a": "a42.json",
+        "b": "b42.json"
+      },
+      "metrics": {
+        "enemy.hp": {
+          "before": 0.0,
+          "after": 2.0,
+          "delta": 2.0,
+          "inside_before": true,
+          "inside_after": false
+        },
+        "player.attacks": {
+          "before": 2,
+          "after": 2,
+          "delta": 0,
+          "inside_before": true,
+          "inside_after": true
+        }
+      }
+    }
+  ]
+}

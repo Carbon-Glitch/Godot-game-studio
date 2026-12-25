@@ -1,0 +1,241 @@
+{
+  "status": "passed",
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "engine_result": {
+    "assertions": [
+      {
+        "actual": 2,
+        "expected": 2.0,
+        "frame": 120,
+        "op": "eq",
+        "passed": true,
+        "path": "player.attacks",
+        "path_found": true
+      }
+    ],
+    "fun": "not_measured",
+    "input_events": 13,
+    "observations": [
+      {
+        "frame": 0,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 14.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 0,
+          "phase": "combat",
+          "player": {
+            "attacks": 0,
+            "damage_taken": 0.0,
+            "dashes": 0,
+            "hp": 20.0,
+            "x": 80.0,
+            "y": 160.0
+          }
+        }
+      },
+      {
+        "frame": 15,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 14.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 0,
+          "phase": "combat",
+          "player": {
+            "attacks": 0,
+            "damage_taken": 0.0,
+            "dashes": 0,
+            "hp": 20.0,
+            "x": 96.5,
+            "y": 160.0
+          }
+        }
+      },
+      {
+        "frame": 30,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 8.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 3,
+          "phase": "combat",
+          "player": {
+            "attacks": 1,
+            "damage_taken": 0.0,
+            "dashes": 0,
+            "hp": 20.0,
+            "x": 119.0,
+            "y": 160.0
+          }
+        }
+      },
+      {
+        "frame": 45,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 2.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 3,
+          "phase": "combat",
+          "player": {
+            "attacks": 2,
+            "damage_taken": 0.0,
+            "dashes": 0,
+            "hp": 20.0,
+            "x": 125.0,
+            "y": 160.0
+          }
+        }
+      },
+      {
+        "frame": 60,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 2.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 3,
+          "phase": "combat",
+          "player": {
+            "attacks": 2,
+            "damage_taken": 0.0,
+            "dashes": 1,
+            "hp": 20.0,
+            "x": 129.5,
+            "y": 160.0
+          }
+        }
+      },
+      {
+        "frame": 75,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 2.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 3,
+          "phase": "combat",
+          "player": {
+            "attacks": 2,
+            "damage_taken": 0.0,
+            "dashes": 1,
+            "hp": 20.0,
+            "x": 167.0,
+            "y": 160.0
+          }
+        }
+      },
+      {
+        "frame": 90,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 2.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 3,
+          "phase": "combat",
+          "player": {
+            "attacks": 2,
+            "damage_taken": 0.0,
+            "dashes": 1,
+            "hp": 20.0,
+            "x": 167.0,
+            "y": 160.0
+          }
+        }
+      },
+      {
+        "frame": 105,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 2.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 3,
+          "phase": "combat",
+          "player": {
+            "attacks": 2,
+            "damage_taken": 3.0,
+            "dashes": 1,
+            "hp": 17.0,
+            "x": 167.0,
+            "y": 160.0
+          }
+        }
+      },
+      {
+        "frame": 120,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 2.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 3,
+          "phase": "combat",
+          "player": {
+            "attacks": 2,
+            "damage_taken": 3.0,
+            "dashes": 1,
+            "hp": 17.0,
+            "x": 167.0,
+            "y": 160.0
+          }
+        }
+      },
+      {
+        "frame": 125,
+        "state": {
+          "enemy": {
+            "alive": true,
+            "hp": 2.0
+          },
+          "kills": 0,
+          "loot": 0,
+          "mouse_events": 3,
+          "phase": "combat",
+          "player": {
+            "attacks": 2,
+            "damage_taken": 3.0,
+            "dashes": 1,
+            "hp": 17.0,
+            "x": 167.0,
+            "y": 160.0
+          }
+        }
+      }
+    ],
+    "reason": "",
+    "status": "passed",
+    "visual": "not_measured"
+  },
+  "scenario_sha256": "4f3e999840ac238cef60e090ccef9d5199640c386e4110c9495ff30abb1cd3d7",
+  "evidence": {
+    "input_path": "Input.parse_input_event / InputMap",
+    "functional": "passed",
+    "visual": "not_measured",
+    "fun": "not_measured"
+  }
+}

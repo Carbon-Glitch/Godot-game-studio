@@ -1,0 +1,30 @@
+{
+  "before": "damage7",
+  "after": "damage6",
+  "metrics": {
+    "enemy.hp": [
+      0,
+      0
+    ],
+    "player.attacks": [
+      2,
+      2
+    ]
+  },
+  "pairs": [
+    {
+      "seed": 41,
+      "strategy": "two-strikes",
+      "scene": "range",
+      "a": "a41.json",
+      "b": "b41.json"
+    },
+    {
+      "seed": 42,
+      "strategy": "two-strikes",
+      "scene": "range",
+      "a": "a42.json",
+      "b": "b42.json"
+    }
+  ]
+}

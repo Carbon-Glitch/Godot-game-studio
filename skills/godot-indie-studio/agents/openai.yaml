@@ -1,0 +1,4 @@
+interface:
+  display_name: "独立游戏工作室 · Godot / Web"
+  short_description: "从玩法取舍和美术定调，到 Godot 或 Web 实现与试玩调优"
+  default_prompt: "使用 $godot-indie-studio，按我的项目路由Godot或Web，组织需要的岗位完成设计、实现和实际验证。"
